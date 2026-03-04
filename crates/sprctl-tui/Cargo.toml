@@ -1,0 +1,10 @@
+[package]
+name = "sprctl-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+sprctl = { path = "../sprctl" }
+clap.workspace = true

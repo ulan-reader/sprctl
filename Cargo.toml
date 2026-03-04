@@ -1,0 +1,34 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/sprctl-core",
+    "crates/sprctl-providers",
+    "crates/sprctl",
+    "crates/sprctl-tui"
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+
+
+[workspace.dependencies]
+anyhow = "1.0.102"
+thiserror = "2.0.18"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_yaml = "0.9.34+deprecated"
+serde_json = "1.0.149"
+uuid = { version = "1.21.0", features = ["v4"] }
+
+ignore = "0.4.25"
+crossbeam-channel = "0.5.15"
+
+clap = { version = "4.5.60", features = ["derive"] }
+
+crossterm = "0.29.0"
+ratatui = "0.30.0"
+
+directories = "6.0.0"
+sha2 = "0.11.0-rc.5"
+hex = "0.4.3"
